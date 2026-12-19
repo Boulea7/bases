@@ -9,6 +9,7 @@
       "es2025",
       "ESNext.Array",
       "ESNext.Collection",
+      "ESNext.Error",
       "ESNext.Temporal"
     ],
     "module": "nodenext",
